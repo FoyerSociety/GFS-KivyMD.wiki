@@ -1,6 +1,19 @@
 # GFS - Gestion FoyerSociety
 
-## Documentation 
+
+## Présentation 
+
+### Introduction 
+
+### Galerie
+
+
+
+------------------------------------------------------
+## Documentation
+
+
 ### *Structuration du code*
------------------------------------------------
+
+
 ### *Base de données*
